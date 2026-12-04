@@ -4,6 +4,10 @@
 
 This project compares two methods for recognizing 12 tennis strokes: classifying still images with ResNet50 and classifying body-pose sequences extracted from video.
 
+![Tennis video frames with detected body skeletons overlaid in green](report/figures/image_2.png)
+
+*Example body-pose detections from tennis video frames.*
+
 | Field | Details |
 |---|---|
 | **Course project** | Human Activity Recognition |
