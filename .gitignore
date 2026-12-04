@@ -1,0 +1,63 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Local credentials and editor / OS files
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# THETIS videos and reproducible extracted data
+dataset/
+VIDEO_RGB/
+frames_raw/
+frames_raw_3frame/
+data_split/
+data_split_3frame/
+skeleton_data/
+skeleton_data_reextract/
+*.npz
+*.npy
+*.avi
+*.mp4
+*.mov
+
+# Model weights (existing .pt files are unmaterialized LFS pointers)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Duplicate archives and transient training outputs
+*.zip
+runs/
+wandb/
+lightning_logs/
+*.tmp
+
+# LaTeX intermediate files; keep report PDF, source, and figures
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.out
